@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Bienvenido</h1>
+        <p>Ingresa tus datos para continuar</p>
+
+        <form id="formulario">
+            <label for="usuario">Usuario (correo electrónico)</label>
+            <input type="email" id="usuario" placeholder="Ingresa tu correo" required>
+
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasena" placeholder="Ingresa tu contraseña" required>
+
+            <button type="submit">Iniciar sesión</button>
+            <p id="mensaje"></p>
+        </form>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
